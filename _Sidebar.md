@@ -1,44 +1,10 @@
 # 👨‍👩‍👦 모면
-- ### **[그라운드 룰](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/Ground-Rules)**
-- ### **[컨벤션 룰](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/Ground-Rules#%EC%BB%A8%EB%B2%A4%EC%85%98)**
+- ### [그라운드 룰](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/Ground-Rules)
+- ### [컨벤션 룰](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/Ground-Rules#%EC%BB%A8%EB%B2%A4%EC%85%98)
 ## 📝 문서
-<details>
-    <summary>프로젝트 기획</summary>
-    <ul>
-    	<li>기획서</li>
-    	<li>요구사항&기능</li>
-    	<li>유저 시나리오</li>
-    </ul>
-</details>
-<details>
-    <summary>프로젝트 디자인</summary>
-    <ul>
-    	<li>기술스택</li>
-    	<li>아키텍쳐</li>
-    </ul>
-</details>
-<details>
-    <summary>프로젝트 계획</summary>
-    <ul>
-    	<li>간트차트</li>
-    	<li>백로그</li>
-    </ul>
-</details>
-<details>
-    <summary>프로젝트 데이터</summary>
-    <ul>
-    	<li>플로우차트</li>
-    	<li>ERD</li>
-    </ul>
-</details>
-
-<details>
-    <summary>API명세</summary>
-    <ul>
-    	<li>API 명세</li>
-    	<li>API 테스트</li>
-    </ul>
-</details>
+- ### 기획서
+- ### 디자인
+- ### API명세서
 
 ## 👨🏻‍💻 기록
 <details>
