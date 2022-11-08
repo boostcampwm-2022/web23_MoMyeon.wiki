@@ -3,7 +3,7 @@
 - ### [컨벤션 룰](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/Ground-Rules#%EC%BB%A8%EB%B2%A4%EC%85%98)
 ## 📝 문서
 - ### [기획서](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5B%EB%AC%B8%EC%84%9C%5D%EA%B8%B0%ED%9A%8D%EC%84%9C)
-- ### [디자인]()
+- ### [디자인](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5B%EB%AC%B8%EC%84%9C%5D%EB%94%94%EC%9E%90%EC%9D%B8)
 - ### [API명세서](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5B%EB%AC%B8%EC%84%9C%5DAPI%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ## 👨🏻‍💻 기록
