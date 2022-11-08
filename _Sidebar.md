@@ -21,7 +21,6 @@
     <ul>
     	<li>간트차트</li>
     	<li>백로그</li>
-    	<li></li>
     </ul>
 </details>
 <details>
