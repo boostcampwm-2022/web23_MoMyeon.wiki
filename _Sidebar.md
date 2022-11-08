@@ -1,5 +1,5 @@
 # 👨‍👩‍👦 모면
-## [그라운드 룰]()
+## [그라운드 룰](../Ground-Rules)
 ## 📝 문서
 <details>
     <summary>프로젝트 기획</summary>
