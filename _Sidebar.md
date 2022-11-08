@@ -10,11 +10,11 @@
 <details>
     <summary>Week1</summary>
     <ul>
-    	<li>[day1: 팀빌딩](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5BWeek1%5Dday1)</li>
-    	<li>[day2: 스크럼](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek1%5Dday2)</li>
-    	<li>[day3: 스크럼](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek1%5Dday3)</li>
-    	<li>[day4: 스크럼](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek1%5Dday4)</li>
-    	<li>[day5: 회고🤔](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek1%5Dday5)</li>
+    	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5BWeek1%5Dday1">day1: 팀빌딩</a></li>
+    	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5BWeek1%5Dday2">day1: 스크럼</a></li>
+    	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5BWeek1%5Dday3">day1: 스크럼</a></li>
+    	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5BWeek1%5Dday4">day1: 스크럼</a></li>
+    	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5BWeek1%5Dday5">day1: day5: 회고🤔</a></li>
     </ul>
 </details>
 <details>
