@@ -1,5 +1,6 @@
 # 👨‍👩‍👦 모면
-- ### **[Ground Rules](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/Ground-Rules)**
+- ### **[그라운드 룰](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/Ground-Rules)**
+- ### **[컨벤션 룰](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/Ground-Rules)**
 ## 📝 문서
 <details>
     <summary>프로젝트 기획</summary>
