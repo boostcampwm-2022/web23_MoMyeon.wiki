@@ -2,9 +2,9 @@
 - ### [그라운드 룰](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/Ground-Rules)
 - ### [컨벤션 룰](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/Ground-Rules#%EC%BB%A8%EB%B2%A4%EC%85%98)
 ## 📝 문서
-- ### 기획서
-- ### 디자인
-- ### API명세서
+- ### [기획서]()
+- ### [디자인]()
+- ### [API명세서](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5B%EB%AC%B8%EC%84%9C%5DAPI%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ## 👨🏻‍💻 기록
 <details>
