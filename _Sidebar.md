@@ -1,6 +1,6 @@
 # 👨‍👩‍👦 모면
 ## 그라운드 룰
-# 📝 문서
+## 📝 문서
 <details>
     <summary>프로젝트 기획</summary>
     <ul>
@@ -40,7 +40,7 @@
     </ul>
 </details>
 
-# 👨🏻‍💻 스프린트&스크럼
+## 👨🏻‍💻 스프린트&스크럼
 <details>
     <summary>Week1</summary>
     <ul>
@@ -96,7 +96,7 @@
     </ul>
 </details>
 
-# 🤔 회고
+## 🤔 회고
 <details>
     <summary>회고</summary>
     <ul>
@@ -109,7 +109,7 @@
     </ul>
 </details>
 
-# 🧑‍🏫 멘토링
+## 🧑‍🏫 멘토링
 <details>
     <summary>멘토링</summary>
     <ul>
@@ -122,4 +122,4 @@
     </ul>
 </details>
 
-# 스터디/학습
+## 스터디/학습
