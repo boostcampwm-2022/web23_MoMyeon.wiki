@@ -39,7 +39,7 @@
     </ul>
 </details>
 
-## 👨🏻‍💻 스프린트&스크럼
+## 👨🏻‍💻 기록
 <details>
     <summary>Week1</summary>
     <ul>
@@ -47,6 +47,7 @@
     	<li>day2</li>
     	<li>day3</li>
     	<li>day4</li>
+    	<li>day5: 회고🤔</li>
     </ul>
 </details>
 <details>
@@ -56,6 +57,7 @@
     	<li>day2</li>
     	<li>day3</li>
     	<li>day4</li>
+    	<li>day5: 회고🤔</li>
     </ul>
 </details>
 <details>
@@ -65,6 +67,7 @@
     	<li>day2</li>
     	<li>day3</li>
     	<li>day4</li>
+    	<li>day5: 회고🤔</li>
     </ul>
 </details>
 <details>
@@ -74,6 +77,7 @@
     	<li>day2</li>
     	<li>day3</li>
     	<li>day4</li>
+    	<li>day5: 회고🤔</li>
     </ul>
 </details>
 <details>
@@ -83,6 +87,7 @@
     	<li>day2</li>
     	<li>day3</li>
     	<li>day4</li>
+    	<li>day5: 회고🤔</li>
     </ul>
 </details>
 <details>
@@ -92,19 +97,7 @@
     	<li>day2</li>
     	<li>day3</li>
     	<li>day4</li>
-    </ul>
-</details>
-
-## 🤔 회고
-<details>
-    <summary>회고</summary>
-    <ul>
-    	<li>week1</li>
-    	<li>week2</li>
-    	<li>week3</li>
-    	<li>week4</li>
-    	<li>week5</li>
-    	<li>week6</li>
+    	<li>day5: 회고🤔</li>
     </ul>
 </details>
 
