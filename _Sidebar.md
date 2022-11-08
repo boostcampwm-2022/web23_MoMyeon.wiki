@@ -96,7 +96,7 @@
     </ul>
 </details>
 
-🤔 회고
+# 🤔 회고
 <details>
     <summary>회고</summary>
     <ul>
