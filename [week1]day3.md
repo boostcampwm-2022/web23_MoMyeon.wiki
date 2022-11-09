@@ -8,5 +8,5 @@
 
 ## 오늘 할 일 
 1) 기술스택 정하기
-2) 와이어 프레임 수정 & 유저 시나리오 작성
+2) [와이어 프레임 수정](https://www.figma.com/file/uMr2OGZMx8ILY0H96KQ5YF/%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84-%26-%EA%B8%B0%ED%9A%8D%EC%95%88?node-id=0%3A1) & [유저 시나리오 작성](https://docs.google.com/document/d/1GON6xCaJqwb2s2zIZOWbnjotHP3tbirO8gAISTcTyQI/edit?usp=sharing)
 3) Feature list 작성
