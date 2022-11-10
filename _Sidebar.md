@@ -18,8 +18,8 @@
             <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek1%5Dday1">day1: 팀빌딩</a>
         </li>
     	<li>
-            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek1%5Dday2">day2: 스크럼</a>
-            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek1%5Dmentoring">맨토링</a>
+            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek1%5Dday2">day2: 스크럼</a> | 
+            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek1%5Dmentoring">맨토링🧑‍🏫</a>
         </li>
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek1%5Dday3">day3: 스크럼</a></li>
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek1%5Dday4">day4: 스크럼</a></li>
@@ -77,7 +77,7 @@
     </ul>
 </details>
 
-## 🧑‍🏫 멘토링
+##  멘토링
 
 <details>
     <summary>멘토링</summary>
