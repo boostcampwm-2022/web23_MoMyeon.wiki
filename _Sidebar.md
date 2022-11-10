@@ -77,20 +77,6 @@
     </ul>
 </details>
 
-##  멘토링
-
-<details>
-    <summary>멘토링</summary>
-    <ul>
-    	<li>week1</li>
-    	<li>week2</li>
-    	<li>week3</li>
-    	<li>week4</li>
-    	<li>week5</li>
-    	<li>week6</li>
-    </ul>
-</details>
-
 ## 스터디/학습
 
 <details>
