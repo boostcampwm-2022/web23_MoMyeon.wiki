@@ -77,7 +77,7 @@
     </ul>
 </details>
 
-## 스터디/학습
+## ✏️ 스터디/학습
 
 <details>
     <summary>피어세션</summary>
