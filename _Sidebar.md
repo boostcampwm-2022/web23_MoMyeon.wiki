@@ -1,17 +1,26 @@
 # 👨‍👩‍👦 모면
+
 - ### [그라운드 룰](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/Ground-Rules)
 - ### [컨벤션 룰](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/Ground-Rules#%EC%BB%A8%EB%B2%A4%EC%85%98)
+
 ## 📝 문서
+
 - ### [기획서](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5B%EB%AC%B8%EC%84%9C%5D%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - ### [디자인](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5B%EB%AC%B8%EC%84%9C%5D%EB%94%94%EC%9E%90%EC%9D%B8)
 - ### [API명세서](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5B%EB%AC%B8%EC%84%9C%5DAPI%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ## 👨🏻‍💻 기록
+
 <details>
     <summary>Week1</summary>
     <ul>
-    	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5BWeek1%5Dday1">day1: 팀빌딩</a></li>
-    	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5BWeek1%5Dday2">day2: 스크럼</a></li>
+    	<li>
+            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5BWeek1%5Dday1">day1: 팀빌딩</a>
+        </li>
+    	<li>
+            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5BWeek1%5Dday2">day2: 스크럼</a>
+            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5BWeek1%5mentoring">맨토링</a>>
+        </li>
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5BWeek1%5Dday3">day3: 스크럼</a></li>
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5BWeek1%5Dday4">day4: 스크럼</a></li>
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5BWeek1%5Dday5">day5: 회고🤔</a></li>
@@ -69,6 +78,7 @@
 </details>
 
 ## 🧑‍🏫 멘토링
+
 <details>
     <summary>멘토링</summary>
     <ul>
@@ -95,4 +105,3 @@
     	<li>양식</li>
     </ul>
 </details>
-
