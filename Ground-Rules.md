@@ -136,8 +136,10 @@
 - 테스트 파일 : 파일명 + .test  (Header.tsx  ⇒ Header.test.tsx)
 - 파일 : `camelCase`
     - Export Default 파일이라면, 해당 요소 이름
-    - css
-- 프론트엔드 .뒤에 역할 붙이기 (calculate.component.tsx)
+    - css, scss
+- 파일 명 `.`뒤에 역할 붙이기 
+    - calculate.component.tsx
+    - main.controller.ts
 
 ## **코드 컨벤션**
 
@@ -204,3 +206,6 @@
     - sprint: 주차별
     - feat : dev를 기능별로 나누어 개발하기 위한 브랜치
         - 예시: [mainMenu]/#7
+
+2022.11.08. 최초 작성
+2022.11.14. 일부 수정(파일 컨벤션)
