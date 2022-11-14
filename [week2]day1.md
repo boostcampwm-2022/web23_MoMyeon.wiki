@@ -23,7 +23,7 @@
     - 로그인, 메인페이지, 모의면접 생성, 모의면접 상세 확인, 수정/삭제
 
 
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<google-sheets-html-origin>
 
 테스트 목적과 상황 | 시나리오 진행에 필요한 값 | 시나리오 진행에 필요한 조건(액션) | 시나리오 완료 시 보장하는 결과
 -- | -- | -- | --
