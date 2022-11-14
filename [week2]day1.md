@@ -17,6 +17,8 @@
     - day4 : (순규,용석 1500~1800 그린랩스)
         - 배포 세팅 
 - [Feature List](https://docs.google.com/spreadsheets/d/1gXSn103ELNSmDSsqU3sBvBdIzm2hW027mbipSYNtNcw/edit#gid=0)
+
+- [Figma](https://www.figma.com/file/rvJr8wxpIIOc5hjMMyHDdN/%EB%B6%80%EC%8A%A4%ED%8A%B8%EC%BA%A0%ED%94%84-%2F-%EB%AA%A8%EB%A9%B4?node-id=0%3A1)  
     - 기능 목록 업데이트를 포함한 회의 내용(Wiki, Slack 분야 별 채널에 공유/매주 월 13:00까지)
 - 데모 시나리오 작성 → 진행 계획 수립
     - 금요일 시연(메인페이지)
