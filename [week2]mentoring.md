@@ -6,7 +6,7 @@
 
     - Github project 사용
 - FE
-    - ~
+    - 메인페이지, 로그인 모달, 모의면접 생성글, 모의면접 리스트 페이지 작성
 - BE
     - [ERD](https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5B%EB%AC%B8%EC%84%9C%5D%EB%94%94%EC%9E%90%EC%9D%B8#erd)
     - [API 명세](https://docs.google.com/spreadsheets/d/1gXSn103ELNSmDSsqU3sBvBdIzm2hW027mbipSYNtNcw/edit#gid=933038505)
