@@ -12,8 +12,11 @@
     - [API 명세](https://docs.google.com/spreadsheets/d/1gXSn103ELNSmDSsqU3sBvBdIzm2hW027mbipSYNtNcw/edit#gid=933038505)
 
 # 질문하기
-1. next 상태관리
-    - react query 적용 해봤지만, prefetchQuery가 정확히 어떻게 작동하는지 이해하기 힘들었습니다.
+1. next 초기 로딩
+    - 초기 로딩 속도를 올리기 위해 다음과 같은 방법을 적용했습니다.
+       1. serverside에서 데이터를 불러오지 않고, 클라이언트에서 불러온다. => 서버에서 데이터 응답을 기다렸다가 뿌려주면, 렌더링 자체는 빠르지만 데이터 기다리는 동안 block 되기 때문에
+       2. Suspense를 사용하여 데이터 로딩 부분은 늦게 렌더링하게 할려했다 => 이것만 적용해도 헤더 먼저 렌더링 된 후 데이터 응답에 따라 데이터 부분이 렌더링 될줄 알았는데 안됐다. (이유가 무엇일지 잘 모르겠다. hydration과 관려이 있을지도?)
+       3. Suspense와 dynamic loding(lazy loading)을 사용하여 문제를 해결했다 => dynamic import의 옵션을 ssr:false로 줘야하는 이유??, 요런식으로 렌더링 해도 괜찮을지
 
 2. 화상회의 프로그램 `접속-피드백-종료` 로직
     - Q1. 통신방식 (API, Socket)
