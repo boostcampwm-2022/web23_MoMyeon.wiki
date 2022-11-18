@@ -5,9 +5,13 @@
 온라인 모의 면접 서비스 
 
 ## 참여자
-| J102 | J105 | J206 | J219 |
+
+
+
+
+| [J102](https://github.com/Hyodori04)#서효석 | [J105](https://github.com/SeungheonShin)#신승헌 | [J206](https://github.com/yongseok-dev)#최용석 | [J219](https://github.com/kabosuMy3a)#홍순규 |
 ---|---|---|---
-서효석|신승헌|최용석|홍순규
+<img width="100" src="https://avatars.githubusercontent.com/u/57362573?s=60&v=4">|<img width="100" src="https://avatars.githubusercontent.com/u/75475398?s=60&v=4">|<img width="100" src="https://avatars.githubusercontent.com/u/106823684?s=60&v=4">|<img width="100" src="https://avatars.githubusercontent.com/u/44742646?v=4">
 
 ## 개요
 ‘온라인 모의 면접 서비스' 온라인으로 다대다 모의 면접을 모집하고 진행할 수 있는 개발자 대상 서비스. 각자 원하는 질문을 사전에 준비할 수 있으며, 모의 면접 시 이력서 열람, 코멘트 작성, 면접 피드백과 같은 모의 면접 편의 UI를 지원한다.
