@@ -15,3 +15,7 @@
 ![web23_모면 009](https://user-images.githubusercontent.com/106823684/202602521-44dcd1d9-442f-4842-a80d-af4798ac82d1.jpeg)
 ![web23_모면 010](https://user-images.githubusercontent.com/106823684/202602523-c39ad23b-6607-4caa-9782-3c0fa0918b84.jpeg)
 ![web23_모면 011](https://user-images.githubusercontent.com/106823684/202602526-e9a972e1-ea02-472e-bb91-71f38f352cae.jpeg)
+- 무한스크롤은 intersection observer 이용하여 구현되었나요?
+ㄴ넵 맞습니다. react query 사용하여서 infinitequery와 같이 구현했습니다!
+- erdcloud 스카마 작성시 색을 나누는 기준이 있으신가요?
+ㄴ 도메인별로 나누려고 했는데 관계형 테이블이랑 섞여서 관련 도메인 + 관계형테이블 이렇게 색칠했어요
