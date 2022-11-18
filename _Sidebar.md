@@ -88,6 +88,7 @@
     <summary>피어세션</summary>
     <ul>
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek1%5D설계공유">week1: 설계공유</a></li>
+    	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek2%5D데모공유">week2: 데모공유</a></li>
     </ul>
 </details>
 <details>
