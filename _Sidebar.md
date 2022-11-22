@@ -100,6 +100,6 @@
     <summary>학습정리</summary>
     <ul>
     	<li>양식</li>
-    	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/domain+ssl">도메인+SSL인증</a></li>
+    	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/Domain-SSL-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0">도메인+SSL인증</a></li>
     </ul>
 </details>
