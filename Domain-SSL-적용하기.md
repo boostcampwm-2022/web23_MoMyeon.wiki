@@ -73,10 +73,12 @@
 10. Download
 ![image](https://user-images.githubusercontent.com/106823684/203210003-88b4722e-176a-438b-ba74-6fbf73831193.png)
 압축을 풀어주면 인증서와 키가 들어 있다.
-├── ca_bundle.crt
-├── certificate.crt
-└── private.key
+- ├── ca_bundle.crt
+- ├── certificate.crt
+- └── private.key
 11. 서버에 접속해 구동하는 서버에서 인증서를 다운받아 적용시키면 된다.
+- `momyeon.site` 로 받은 인증서를 `dev.momyeon.site`에 적용 시키면 안전하지 않은 연결로 나오게 된다.
 ![image](https://user-images.githubusercontent.com/106823684/203213118-a5d587c1-279b-4341-8b1c-edf47945935c.png)
-12. 어랏!! 안전하지 않은 페이지라고 나온다...
-![image](https://user-images.githubusercontent.com/106823684/203213501-a829f5a7-464c-46b8-a3e5-5c2aed0eed78.png)
+13. `dev.momyeon.site`로 다시 인증을 받고, 인증서를 변경하니, 정상적으로 연결되었다.
+![image](https://user-images.githubusercontent.com/106823684/203214260-f79e0815-4715-43eb-b65b-8e77a00a7b39.png)
+* 신청하는 호스트 도메인 확인이 필요하다!
