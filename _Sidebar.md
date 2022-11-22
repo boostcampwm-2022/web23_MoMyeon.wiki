@@ -41,8 +41,8 @@
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek2%5Dday5">day5: 회고🤔</a></li>
     </ul>
 </details>
-<details>
-    <summary>Week3</summary>
+
+> Week3
     <ul>
     	<li>
             <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek3%5Dday1">day1: 스프린트</a>
@@ -55,7 +55,7 @@
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek3%5Dday4">day4: 스크럼</a></li>
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek3%5Dday5">day5: 회고🤔</a></li>
     </ul>
-</details>
+
 <details>
     <summary>Week4</summary>
     <ul>
@@ -89,17 +89,13 @@
 
 ## ✏️ 스터디/학습
 
-<details>
-    <summary>피어세션</summary>
+**피어세션**
     <ul>
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek1%5D설계공유">week1: 설계공유</a></li>
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek2%5D데모공유">week2: 데모공유</a></li>
     </ul>
-</details>
-<details>
-    <summary>학습정리</summary>
+
+**학습정리**
     <ul>
-    	<li>양식</li>
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/Domain-SSL-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0">도메인+SSL인증</a></li>
     </ul>
-</details>
