@@ -32,6 +32,7 @@ server {
   - `/etc/nginx/conf.d/default.conf`
     - `location`에 `proxy_pass` 작성
     - `$PORT`서버 내부에 실행되는 포트입력
+  - server 에서 listen 하는 포트는 당연 ACG나 방화벽을 열어주어야 한다
 ```
 server {
     listen	 443 ssl;
