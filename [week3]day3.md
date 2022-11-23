@@ -8,7 +8,8 @@
   - TURN 서버용 인스턴스 생성 후 https 적용
   - coturn 설정 후 테스트, 정상 작동 확인
 - 용석
-  - 도메인 구입 및 설정 -> nCloud SSL적용- webRTC 1:1 연결
+  - 도메인 구입 및 설정 -> nCloud SSL적용
+  - webRTC 1:1 연결
 - 순규
   - webRTC 학습 및 레포지토리 따로 파서 구현
 
@@ -19,7 +20,9 @@
 - 승헌
   - mediasoup 데모 참고해서 서버 부분 이해하기
 - 용석
-  - NginX설치 SSL 인증서 설정- coTURN 서버 띄우기- webRTC 1:N 연결(https://mediasoup.org/ 데모 세팅)
+  - NginX설치 SSL 인증서 설정
+  - coTURN 서버 띄우기
+  - webRTC 1:N 연결(https://mediasoup.org/ 데모 세팅)
 - 순규
   -  webRTC 추가학습
 ## 이슈
