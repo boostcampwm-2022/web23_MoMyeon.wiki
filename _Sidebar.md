@@ -41,8 +41,8 @@
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek2%5Dday5">day5: 회고🤔</a></li>
     </ul>
 </details>
-
-> Week3
+<details>
+  <summary> Week3 </summary>
     <ul>
     	<li>
             <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek3%5Dday1">day1: 스프린트</a>
@@ -55,6 +55,7 @@
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek3%5Dday4">day4: 스크럼</a></li>
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek3%5Dday5">day5: 회고🤔</a></li>
     </ul>
+</details>
 
 <details>
     <summary>Week4</summary>
@@ -66,6 +67,7 @@
     	<li>day5: 회고🤔</li>
     </ul>
 </details>
+
 <details>
     <summary>Week5</summary>
     <ul>
