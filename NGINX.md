@@ -50,3 +50,4 @@ server {
 - install: https://docs.3rdeyesys.com/compute/ncloud_compute_lemp_nginx_install_setting_ubuntu_guide.html
 - SSL: https://docs.3rdeyesys.com/compute/ncloud_compute_lemp_nginx_ssl_setting_ubuntu_guide.html
 - proxy: https://hello-bryan.tistory.com/173
+- https://www.lesstif.com/system-admin/nginx-http-https-force-redirect-to-ssl-113344694.html
