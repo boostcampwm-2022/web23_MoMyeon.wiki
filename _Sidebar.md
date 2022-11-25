@@ -60,32 +60,47 @@
 <details>
     <summary>Week4</summary>
     <ul>
-    	<li>day1</li>
-    	<li>day2</li>
-    	<li>day3</li>
-    	<li>day4</li>
-    	<li>day5: 회고🤔</li>
+    	<li>
+            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek4%5Dday1">day1: 스프린트</a>
+        </li>
+    	<li>
+            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek4%5Dday2">day2: 스크럼</a> | 
+            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek4%5Dmentoring">멘토링🧑‍🏫</a>
+        </li>
+    	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek4%5Dday3">day3: 스크럼</a></li>
+    	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek4%5Dday4">day4: 스크럼</a></li>
+    	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek4%5Dday5">day5: 회고🤔</a></li>
     </ul>
 </details>
 
 <details>
     <summary>Week5</summary>
     <ul>
-    	<li>day1</li>
-    	<li>day2</li>
-    	<li>day3</li>
-    	<li>day4</li>
-    	<li>day5: 회고🤔</li>
+    	<li>
+            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek5%5Dday1">day1: 스프린트</a>
+        </li>
+    	<li>
+            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek5%5Dday2">day2: 스크럼</a> | 
+            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek5%5Dmentoring">멘토링🧑‍🏫</a>
+        </li>
+    	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek5%5Dday3">day3: 스크럼</a></li>
+    	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek5%5Dday4">day4: 스크럼</a></li>
+    	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek5%5Dday5">day5: 회고🤔</a></li>
     </ul>
 </details>
 <details>
     <summary>Week6</summary>
     <ul>
-    	<li>day1</li>
-    	<li>day2</li>
-    	<li>day3</li>
-    	<li>day4</li>
-    	<li>day5: 회고🤔</li>
+    	<li>
+            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek6%5Dday1">day1: 스프린트</a>
+        </li>
+    	<li>
+            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek6%5Dday2">day2: 스크럼</a> | 
+            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek6%5Dmentoring">멘토링🧑‍🏫</a>
+        </li>
+    	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek6%5Dday3">day3: 스크럼</a></li>
+    	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek6%5Dday4">day4: 스크럼</a></li>
+    	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek6%5Dday5">day5: 회고🤔</a></li>
     </ul>
 </details>
 
