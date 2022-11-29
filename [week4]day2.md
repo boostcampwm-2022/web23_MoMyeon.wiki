@@ -30,7 +30,7 @@
 - 순규
   - 메인페이지 완성 
   - webRTC component 작업
-  - mediasoup 데모 보면서 적용 필요한 것들 설정해보기.
+  - webRTC, mediasoup 데모 보면서 적용 필요한 것들 설정해보기.
   - 면접프로그램 component 작업
 
 ## 이슈
