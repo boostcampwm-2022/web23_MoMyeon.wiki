@@ -1,5 +1,3 @@
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
 11.29.(화)
 --
 ## 어제 한 일
@@ -31,7 +29,9 @@
  
 - 순규
   - 메인페이지 완성 
-  - 배포 결과에 따라 webRTC component 만들기
+  - webRTC component 작업
+  - mediasoup 데모 보면서 적용 필요한 것들 설정해보기.
+  - 면접프로그램 component 작업
 
 ## 이슈
 
@@ -50,5 +50,9 @@
    - 프론트 코드 배포 서버에서 동작 실패 
    - 개인 인스턴스에서 동작 확인 
    - 이식하려면 결국 프론트 배포 서버에서 동작되게 해야 함 
+
+   - 화질 열화 문제
+   - mediasoup 문제인지, 미디어캡처 쪽 문제인지 확인
+   - 화질 관련 속성 뭐 있는지 확인
 
 
