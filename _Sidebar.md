@@ -110,7 +110,7 @@
     <ul>
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek1%5D설계공유">week1: 설계공유</a></li>
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek2%5D데모공유">week2: 데모공유</a></li>
-        <li><a href="https://arrow-chickadee-632.notion.site/web23-3-8b10f59261444ea094076590896aa86b">week3: 데모공유</a></li>
+        <li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek2%5D데모공유">week3: 데모공유</a></li>
     </ul>
 
 **학습정리**
