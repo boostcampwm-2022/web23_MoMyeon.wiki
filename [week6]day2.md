@@ -12,6 +12,6 @@ post 참여 상태 관리 (로직 수정)
 
 ## 해야 할 일:
 
-[에러 수정](https://github.com/boostcampwm-2022/web23_MoMyeon/issues/200)
-[면접 프로그램 TODO](https://github.com/boostcampwm-2022/web23_MoMyeon/issues/201)
-백엔드 에러 수정
+[에러 수정](https://github.com/boostcampwm-2022/web23_MoMyeon/issues/200)  
+[면접 프로그램 TODO](https://github.com/boostcampwm-2022/web23_MoMyeon/issues/201)  
+백엔드 에러 수정  
