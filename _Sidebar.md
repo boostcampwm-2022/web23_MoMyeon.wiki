@@ -80,8 +80,7 @@
             <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek5%5Dday1">day1: 스프린트</a>
         </li>
     	<li>
-            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek5%5Dday2">day2: 스크럼</a> | 
-            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek5%5Dmentoring">멘토링🧑‍🏫</a>
+            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek5%5Dday2">day2: 스크럼</a>
         </li>
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek5%5Dday3">day3: 스크럼</a></li>
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek5%5Dday4">day4: 스크럼</a></li>
@@ -95,8 +94,7 @@
             <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek6%5Dday1">day1: 스프린트</a>
         </li>
     	<li>
-            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek6%5Dday2">day2: 스크럼</a> | 
-            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek6%5Dmentoring">멘토링🧑‍🏫</a>
+            <a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek6%5Dday2">day2: 스크럼</a>
         </li>
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek6%5Dday3">day3: 스크럼</a></li>
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek6%5Dday4">day4: 스크럼</a></li>
@@ -111,6 +109,9 @@
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek1%5D설계공유">week1: 설계공유</a></li>
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek2%5D데모공유">week2: 데모공유</a></li>
         <li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek3%5D데모공유">week3: 데모공유</a></li>
+        <li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek4%5D데모공유">week4: 데모공유</a></li>
+        <li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek5%5D데모공유">week5: 데모공유</a></li>
+        <li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/%5Bweek6%5D데모공유">week6: 최종발표</a></li>
     </ul>
 
 **학습정리**
