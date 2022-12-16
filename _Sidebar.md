@@ -119,4 +119,5 @@
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/Domain-SSL-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0">도메인+SSL인증서 받기</a></li>
     	<li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/NGINX">NGINX세팅(설치+SSL+프록시)</a></li>
         <li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/Redis로-요청을-빠르게-처리하기">Redis로 요청 빠르게 처리하기</a></li>
+        <li><a href="https://github.com/boostcampwm-2022/web23_MoMyeon/wiki/검색엔진-최적화를-위한-길:-성능을-중점으로">검색엔진 최적화를 위한 길: 성능을 중점으로</a></li>
     </ul>
