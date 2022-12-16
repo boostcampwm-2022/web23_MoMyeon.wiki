@@ -6,9 +6,6 @@
 
 ## 참여자
 
-
-
-
 | [J102](https://github.com/Hyodori04)#서효석 | [J105](https://github.com/SeungheonShin)#신승헌 | [J206](https://github.com/yongseok-dev)#최용석 | [J219](https://github.com/kabosuMy3a)#홍순규 |
 ---|---|---|---
 <img width="100" src="https://avatars.githubusercontent.com/u/57362573?s=60&v=4">|<img width="100" src="https://avatars.githubusercontent.com/u/75475398?s=60&v=4">|<img width="100" src="https://avatars.githubusercontent.com/u/106823684?s=60&v=4">|<img width="100" src="https://avatars.githubusercontent.com/u/44742646?v=4">
@@ -37,3 +34,32 @@
     - 구현을 하면서 흥미를 많이 느낄 수 있으면 좋겠다
     - 팀원들과 충분히 소통을 하는 경험을 갖고 싶다
     - 디테일, 실용 가능한 서비스 제작
+
+## 기능 소개
+
+- 메인페이지
+    - 무한스크롤 & 카테고리 검색
+![무한스크롤](https://user-images.githubusercontent.com/106823684/208058829-6e2a6091-e522-4bda-8178-733c78bcb06a.gif)
+    - 로그인 & 로그아웃
+![로그인로그아웃](https://user-images.githubusercontent.com/106823684/208058872-22fdd4c1-08be-4ba3-8a5c-7dc6025a7132.gif)
+- 상세페이지
+    - 작성
+![모의면접모집](https://user-images.githubusercontent.com/106823684/208059170-e5fc71c2-098d-4226-9e62-bbd8b22c68e5.gif)
+    - 보기
+![상세보기](https://user-images.githubusercontent.com/106823684/208059117-e7f9b63f-c5d2-4166-b2ff-e1be1e87d978.gif)
+        
+- 면접프로그램
+    - 모의면접 접속
+![모의면접 입장](https://user-images.githubusercontent.com/106823684/208059216-56665459-9e5a-40eb-ba70-2d76905c666a.gif)
+    - 피드백 입력
+![피드백 입력](https://user-images.githubusercontent.com/106823684/208059258-47698656-691b-436a-9a45-266fd26dd33b.gif)
+    - 피드백 결과 
+![피드백 보기](https://user-images.githubusercontent.com/106823684/208059324-e807a80f-b873-4bf7-8c0d-ec8a9f1f38b1.gif)
+        
+- 마이페이지
+    - 이력서 관리
+![이력서](https://user-images.githubusercontent.com/106823684/208059407-41b83b6b-72d8-4582-8bab-2abf0d1d46ad.gif)
+    - 면접 관리
+![모의면접 관리](https://user-images.githubusercontent.com/106823684/208059431-58b7f817-0bb7-40bd-9e1c-8922b83bf0d1.gif)
+    - 면접 질문 관리
+![질문관리](https://user-images.githubusercontent.com/106823684/208059473-10018c71-02de-458b-9ab6-aa205bb67ba7.gif)
